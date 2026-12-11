@@ -1,10 +1,16 @@
 <div align="center">
 
+<img src="https://komarev.com/ghpvc/?username=baijiazheng&label=访客&color=4fc3f7&style=for-the-badge" alt="visitors" />
+
 # 白佳正 · JB
+
+<a href="https://github.com/baijiazheng">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Noto+Sans&weight=600&size=24&pause=1000&color=4FC3F7&center=true&vCenter=true&width=600&lines=RoboMaster+%E8%A7%86%E8%A7%89%E7%BB%84+%E8%B4%9F%E8%B4%A3%E4%BA%BA;%E8%87%AA%E7%9E%84%E7%B3%BB%E7%BB%9F%20%C2%B7%20%E4%BA%91%E5%8F%B0%E6%8E%A7%E5%88%B6%20%C2%B7%20%E5%B5%8C%E5%85%A5%E5%BC%8F;becoming+a+mechatronics+engineer%2C+one+project+at+a+time." alt="Typing SVG" />
+</a>
 
 **大二 · 北华航天工业学院 · RoboMaster 视觉组**
 
-*becoming a mechatronics engineer, one project at a time.*
+<img src="https://skillicons.dev/icons?i=python,cpp,c,linux,git,ubuntu,opencv,raspberrypi,arduino,vscode&perline=10" alt="skills" />
 
 </div>
 
@@ -93,6 +99,14 @@ RM 视觉组         负责人
 相机标定           重投影误差 0.22 px
 识别精度           300mm 处 ±10mm（3.3%）
 ```
+
+---
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=baijiazheng&theme=tokyonight&hide_border=true&background=0D1117&stroke=4FC3F7&ring=81C784&fire=FFD54F&currStreakLabel=4FC3F7" alt="GitHub Streak" />
+
+</div>
 
 ---
 
